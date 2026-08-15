@@ -2,7 +2,8 @@
 
 Interface web do **ByteBank**, criada para consumir e demonstrar as funcionalidades da API REST desenvolvida em Java + Spring Boot.
 
-![ByteBank Dashboard](docs/bytebank-dashboard.png)
+<img width="1901" height="947" alt="image" src="https://github.com/user-attachments/assets/92633bd2-e0fa-4463-be33-701d262c1205" />
+
 
 ---
 
